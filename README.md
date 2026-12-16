@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/black-spectrum-counterexample). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # The dodecahedron refutes the black-spectrum conjecture for cubic graphs
 
 **Claim.** Conjecture 4.1 of R.-X. Hao, Y. Luo, E. Máčajová, *2-quasi-bisections of subcubic
